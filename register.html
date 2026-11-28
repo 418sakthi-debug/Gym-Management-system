@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Member Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f8f5;
+            margin: 0;
+            padding: 0;
+        }
+        .form-box {
+            width: 420px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            box-shadow: 0 0 10px #aaa;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+            color: #116c4a;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 11px;
+            margin-top: 6px;
+            box-sizing: border-box;
+            border: 1px solid #999;
+            border-radius: 5px;        }
+        .password-info {
+            background: #f1f8f5;
+            border-left: 4px solid #116c4a;
+            padding: 10px;
+            margin-top: 8px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 22px;
+            background: #116c4a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .links a {
+            color: #116c4a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="form-box">
+    <h2>Member Registration</h2>
+    <form action="register.php" method="POST">
+        <label>Username</label>
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter username"
+            required
+        >
+        <label>Password</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+            minlength="8"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%^&+=!]).{8,}"
+            title="Password must contain at least 8 characters, one uppercase letter, one lowercase letter, one number and one special character."
+            required
+        >
+        <div class="password-info">
+            <strong>Password must contain:</strong>
+            <br>
+            ✓ Minimum 8 characters
+            <br>
+            ✓ At least 1 uppercase letter (A-Z)
+            <br>
+            ✓ At least 1 lowercase letter (a-z)
+            <br>
+            ✓ At least 1 number (0-9)
+            <br>
+            ✓ At least 1 special character (@ # $ % ^ & + = !)
+        </div>
+        <label>Email</label>
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter email"
+            required
+        >
+        <label>Mobile Number</label>
+        <input
+            type="tel"
+            name="mobile"
+            placeholder="Enter 10-digit mobile number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+        <button type="submit">
+            Register
+        </button>
+    </form>
+   <div class="links">
+    <p>
+        Already have an account?
+        <a href="login.html">Login</a>
+    </p>
+    <p>
+        <a href="index.html">Go to Home</a>
+    </p>
+</div>
+</div>
+</body>
+</html>
