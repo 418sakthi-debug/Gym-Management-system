@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Member Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f8f5;
+            margin: 0;
+            padding: 0;
+        }
+        .login-box {
+            width: 400px;
+            margin: 80px auto;
+            padding: 30px;
+            background: white;
+            box-shadow: 0 0 10px #aaa;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+            color: #116c4a;
+        }
+        label {
+            display: block;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 11px;
+            margin-top: 6px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 25px;
+            background: #116c4a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #0d553b;
+        }
+        .links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .links a {
+            color: #116c4a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="login-box">
+    <h2>Member Login</h2>
+    <form action="login.php" method="POST">
+        <label>Email</label>
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter registered email"
+            required
+        >
+        <label>Password</label>
+        <input
+            type="password"
+            name="password"
+            placeholder="Enter password"
+            required
+        >
+        <button type="submit">
+            Login
+        </button>
+    </form>
+    <div class="links">
+        <p>
+            New member?
+            <a href="register.html">Register</a>
+        </p>
+        <p>
+            <a href="index.html">Go to Home</a>
+        </p>
+    </div>
+</div>
+</body>
+</html>
