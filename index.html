@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Membership Management System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f8f5;
+        }
+        header {
+            background: #116c4a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            width: 90%;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .container h2 {
+            color: #116c4a;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .card {
+            width: 250px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        .card h3 {
+            color: #116c4a;
+        }
+        .card p {
+            color: #555;
+        }
+        button {
+            background: #116c4a;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        button:hover {
+            background: #0d553b;
+        }
+        .navigation {
+            margin-top: 40px;
+        }
+        .navigation a {
+            margin: 10px;
+            color: #116c4a;
+            text-decoration: none;
+           font-weight: bold;
+        }
+        footer {
+            margin-top: 50px;
+            background: #012d1d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1> Gym Membership Management System</h1>
+    <p>Registration and Membership Management</p>
+</header>
+<div class="container">
+    <h2>Welcome to Gym Management System</h2>
+    <p>
+        Manage gym members, registrations and memberships easily.
+    </p>
+    <div class="cards">
+        <!-- Registration -->
+        <div class="card">
+            <h3> Member Registration</h3>
+            <p>
+                Register a new gym user.
+            </p>
+            <a href="register.html">
+                <button>
+                    Register Member
+                </button>
+            </a>
+        </div>
+        <!-- Add Member -->
+        <div class="card">
+            <h3> Member Details</h3>
+            <p>
+                Add complete member information.
+            </p>
+            <a href="member.html">
+                <button>
+                    Add Member
+                </button>
+            </a>
+        </div>
+        <!-- Manage Members -->
+        <div class="card">
+            <h3> Member Management</h3>
+            <p>
+                Search, edit, update and delete members.
+            </p>
+            <a href="search.php">
+                <button>
+                    Manage Members
+                </button>
+            </a>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <div class="navigation">
+        <h3>Quick Links</h3>
+        <a href="index.html"> Home</a>
+        <a href="register.html"> Register</a>
+        <a href="member.html"> Add Member</a>
+        <a href="search.php"> Manage Members</a>
+    </div>
+</div>
+<footer>
+    <p>
+         Gym Membership Management System
+    </p>
+</footer>
+</body>
+</html>
